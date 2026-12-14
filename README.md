@@ -23,8 +23,7 @@ Profissional de dados com formação híbrida em **Análise e Desenvolvimento de
 
 ## 🚀 Projetos em Destaque
 
-### [K8s GenAI & FinOps Data Lakehouse Pipeline](https://github.com/amisadaimodesto/k8s-genai-finops-pipeline)
-Pipeline distribuído e orientado a eventos projetado para **Kubernetes (`k3d` / Cloud)** para ingestão, auditoria fiscal/contratual com **IA Generativa**, armazenamento colunar **Parquet (`SeaweedFS S3`)** e consolidação analítica **Gold (`DuckDB` + `Polars`)**.
+- **[K8s GenAI & FinOps Data Lakehouse Pipeline](https://github.com/amisadaimodesto/k8s-genai-finops-pipeline):** Pipeline distribuído e orientado a eventos projetado para **Kubernetes (`k3d` / Cloud)** para ingestão, auditoria fiscal/contratual com **IA Generativa**, armazenamento colunar **Parquet (`SeaweedFS S3`)** e consolidação analítica **Gold (`DuckDB` + `Polars`)**.
 
 - **[Supply Chain Graph Lakehouse](https://github.com/amisadaimodesto/supply-chain-graph-lakehouse):** Pipeline end-to-end de engenharia de dados, análise topológica e machine learning distribuído com **PySpark, Spark SQL, GraphFrames e MLlib** em **Docker**, modelando malhas logísticas multi-tier (PageRank, Connected Components e previsão de risco de SLA com AUC-ROC 0.938).
 
